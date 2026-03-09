@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Analytics Dashboard · Professional Edition</title>
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <!-- ========== Tailwind CSS (CDN) ========== -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- ========== CSS StyleSheet ========== -->
+<link rel="stylesheet" href="assets/Css/style.css">
+</head>
+
+<body class="antialiased min-h-screen flex flex-col dark">
+
+  <div class="max-w-7xl mx-auto p-5 md:p-8 w-full flex-1">
+
+    <!-- ========== HEADER ========== -->
+    <header class="flex flex-col sm:flex-row justify-between items-center mb-12 gap-4 sm:gap-0">
+      <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight section-title text-center sm:text-left">
+        <i class="fa-brands fa-github mr-2 text-blue-600 dark:text-blue-400"></i>
+        GitHub Analytics
+      </h1>
+
+      <button id="contactBtn"
+        class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 sm:px-6 sm:py-3 md:px-6 md:py-3 rounded-full shadow-lg transition-all duration-200 flex items-center justify-center gap-2 w-full sm:w-auto"
+        onclick="window.location.href='mailto:codebyareeb@gmail.com'">
+        <i class="fa-solid fa-envelope"></i>
+        Contact Developer
+      </button>
+    </header>
+
+    <!-- ========== SEARCH SECTION ========== -->
+    <div class="flex flex-col md:flex-row gap-4 mb-12">
+      <input id="username" type="text" class="search-input flex-1" placeholder="Enter GitHub username (e.g., vercel)">
+      <button onclick="loadGitHub()" class="btn-primary cursor-pointer">
+        <i class="fa-solid fa-magnifying-glass mr-2"></i>Analyze
+      </button>
+    </div>
+
+    <!-- ========== PROFILE CARD ========== -->
+    <div id="profile" class="mb-8"></div>
+
+    <!-- ========== STATS CARDS ========== -->
+    <div id="stats" class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8"></div>
+
+
+    <!-- ========== TOP REPOSITORIES SECTION ========== -->
+    <div class="mt-16">
+      <div class="flex justify-between items-end mb-6">
+        <h2 class="text-2xl md:text-3xl font-semibold section-title">
+          <i class="fa-regular fa-star mr-2 text-amber-400"></i> Top repositories
+        </h2>
+      </div>
+      <div id="repos" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer
+    class="text-center mt-16 py-8 footer-love border-t border-white/30 dark:border-gray-800/50 glass-panel rounded-t-3xl mx-4 md:mx-8">
+    <p class="mt-2 text-sm opacity-70 text-white">
+      &copy; 2026 All Rights Reserved · Developed by <strong>Areeb Chaudhary</strong>
+    </p>
+  </footer>
+
+  <!-- Toast container -->
+  <div id="toast-container" class="fixed top-5 right-5 z-50 flex flex-col gap-2"></div>
+
+  <!-- ========== JavaScript ========== -->
+  <script src="assets/Script/script.js"></script>
+
+</body>
+
+</html>
